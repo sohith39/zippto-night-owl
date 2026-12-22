@@ -1,0 +1,3 @@
+Column,Missing values,Rows removed,Treatment,Reason
+promo_code,280899,0,Retained nulls,No positive discount on delivered rows without a code
+delivered_minutes,18921,0,Retained nulls,Missing only for cancelled and refund transactions

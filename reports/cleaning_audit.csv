@@ -1,0 +1,8 @@
+Transformation,Rows before,Rows after,Rows affected,Action,Row reduction
+Timestamp normalisation,340249,340249,102224,Converted UTC timestamps to IST,0
+City standardisation,340249,340249,102359,Mapped city labels using store master,0
+Duplicate removal,340249,336547,3702,Retained one validated transaction per ID,3702
+Test transaction exclusion,336547,335647,900,Excluded transactions flagged as tests,900
+Cancellation exclusion,335647,326986,8661,Excluded cancelled purchases,8661
+Refund consolidation,326986,316981,10005,Attributed refunds to original purchases,10005
+Feature engineering,316981,316981,316981,Derived analytical attributes,0
