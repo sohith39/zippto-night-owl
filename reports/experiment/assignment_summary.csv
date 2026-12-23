@@ -1,0 +1,3 @@
+experiment_group,assignment_records,unique_customers,allocation_pct,first_assignment,last_assignment
+control,20902,20902,49.77,2026-09-28,2026-09-28
+free_delivery,21098,21098,50.23,2026-09-28,2026-09-28

@@ -1,0 +1,3 @@
+experiment_group,night_orders,ordering_customers,avg_delivery_fee,free_orders,paid_orders,unexpected_fee_orders
+control,13589,4426,25.0,0,13589,0
+free_delivery,15754,4542,0.0,15754,0,0

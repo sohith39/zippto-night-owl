@@ -1,0 +1,7 @@
+Metric,Value
+Expected customers per group,21000.0
+Control customers,20902.0
+Treatment customers,21098.0
+Chi-square statistic,0.9146666666666666
+P-value,0.33887923920748797
+Significance threshold,0.05
