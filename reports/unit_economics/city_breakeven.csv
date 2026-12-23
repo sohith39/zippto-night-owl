@@ -1,0 +1,5 @@
+city,current_orders_per_night,variable_cm_per_order,breakeven_orders_per_night,minimum_whole_orders,additional_orders_needed,required_demand_growth_pct,fixed_cost_recovery_pct
+Bengaluru,44.96,49.39,46.57,47.0,1.61,3.58,96.54
+Mumbai,40.06,48.01,47.91,48.0,7.85,19.6,83.61
+Hyderabad,22.59,49.65,46.32,47.0,23.73,105.01,48.78
+Gurugram,23.39,47.68,48.23,49.0,24.85,106.23,48.49
