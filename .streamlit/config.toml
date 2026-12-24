@@ -1,0 +1,27 @@
+[theme]
+
+base = "light"
+
+# Fox orange for interactive elements
+primaryColor = "#D9682D"
+
+# Main application background
+backgroundColor = "#FAF9F6"
+
+# Sidebar and secondary surfaces
+secondaryBackgroundColor = "#FFFFFF"
+
+# Primary typography
+textColor = "#252820"
+
+font = "sans serif"
+
+
+[client]
+
+toolbarMode = "minimal"
+
+
+[browser]
+
+gatherUsageStats = false
