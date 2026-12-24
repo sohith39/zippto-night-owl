@@ -15,7 +15,7 @@ DASHBOARD_DIR = PROJECT_ROOT / "dashboard" / "data"
 
 
 def get_dataset_path(filename: str) -> Path:
-    """Locate the dashboard dataset in the current environment."""
+    """Locate a reporting dataset in the current environment."""
 
     local_path = PROCESSED_DIR / filename
     deployment_path = DASHBOARD_DIR / filename
@@ -32,22 +32,38 @@ def get_dataset_path(filename: str) -> Path:
 
 
 @st.cache_data(show_spinner=False)
-def _read_orders(path: str, modified_time: int) -> pd.DataFrame:
-    """Cache orders until the underlying dataset changes."""
+def _read_dataset(
+    path: str,
+    modified_time: int
+) -> pd.DataFrame:
+    """Cache a dataset until the underlying file changes."""
 
     with duckdb.connect(database=":memory:") as con:
 
-        orders = con.read_parquet(path).df()
+        dataset = con.read_parquet(path).df()
 
-    return orders
+    return dataset
 
 
 def load_orders() -> pd.DataFrame:
-    """Load the prepared order-level reporting dataset."""
+    """Load the order-level reporting dataset."""
 
     path = get_dataset_path("dashboard_orders.parquet")
 
-    return _read_orders(
+    return _read_dataset(
+        str(path),
+        path.stat().st_mtime_ns
+    )
+
+
+def load_store_nights() -> pd.DataFrame:
+    """Load the complete night operating calendar."""
+
+    path = get_dataset_path(
+        "store_night_economics.parquet"
+    )
+
+    return _read_dataset(
         str(path),
         path.stat().st_mtime_ns
     )
