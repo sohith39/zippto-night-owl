@@ -1,0 +1,5 @@
+customer_segment,customers,customer_share_pct,day_orders,night_orders,total_orders,orders_per_customer,total_gmv,gmv_per_customer,order_share_pct
+Day only,28612,68.12,113541.0,0.0,113541.0,3.97,65337998.5,2283.59,65.36
+Day and night,7740,18.43,30842.0,25330.0,56172.0,7.26,29774540.92,3846.84,32.33
+Inactive,4420,10.52,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Night only,1228,2.92,0.0,4013.0,4013.0,3.27,1891266.02,1540.12,2.31

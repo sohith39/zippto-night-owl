@@ -6,12 +6,15 @@ from components.navigation import render_navigation
 from components.filters import render_filters
 from components.store_analysis import render_store_analysis
 from components.simulator import render_simulator
+from components.retention import render_retention
+from components.spillover import render_spillover
 
 from utils.data_loader import load_orders
 from utils.theme import apply_theme
 
 from views.overview import render_overview
 from views.economics import render_economics
+from views.customers import render_customers
 
 
 st.set_page_config(
@@ -35,7 +38,7 @@ except FileNotFoundError as error:
     st.stop()
 
 
-# Shared navigation and interactive filters.
+# Shared navigation and interactive reporting filters.
 selected_page = render_navigation()
 
 filtered_orders = render_filters(orders)
@@ -56,11 +59,14 @@ elif selected_page == "Unit Economics":
 
 elif selected_page == "Customer Behaviour":
 
-    st.title("Customer behaviour")
+    # Engagement follows all selected order filters.
+    render_customers(filtered_orders)
 
-    st.caption(
-        "Repeat purchasing and customer engagement."
-    )
+    # Cohorts require the complete observation window.
+    render_retention(orders)
+
+    # Research findings preserve the original study population.
+    render_spillover()
 
 elif selected_page == "Experiment Analysis":
 

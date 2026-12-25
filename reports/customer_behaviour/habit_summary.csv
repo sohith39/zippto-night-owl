@@ -1,0 +1,11 @@
+metric,value
+night_customers,8968.0
+repeat_customers,7687.0
+multiweek_customers,7386.0
+four_week_customers,2278.0
+six_week_customers,158.0
+all_week_customers,2.0
+repeat_rate_pct,85.72
+multiweek_rate_pct,82.36
+four_week_rate_pct,25.4
+avg_active_weeks,2.71

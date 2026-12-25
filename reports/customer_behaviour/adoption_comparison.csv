@@ -1,0 +1,3 @@
+night_adoption,customers,avg_pre_launch_orders,avg_post_launch_day_orders,avg_night_orders,avg_total_orders,avg_day_order_change,avg_pre_launch_gmv,avg_post_launch_day_gmv,avg_day_gmv_change,day_variable_cm_per_customer,previously_active_pct,daytime_active_pct
+Night customer,8968,3.4539,3.4391,3.272,6.7111,-0.0148,1991.08,1976.54,-14.53,333.88,86.7,86.31
+Non-night customer,33032,3.3991,3.4373,0.0,3.4373,0.0382,1960.87,1978.02,17.15,334.1,86.19,86.62

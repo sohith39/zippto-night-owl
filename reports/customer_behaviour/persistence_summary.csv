@@ -1,0 +1,3 @@
+experiment_group,assigned_customers,avg_active_weeks,multiweek_customer_pct,four_week_customer_pct,active_both_periods_pct,final_four_weeks_active_pct,final_two_weeks_active_pct,final_week_active_pct,late_weekly_frequency
+control,20902,0.548,16.9075,4.5929,13.2428,17.3381,11.7357,7.1668,0.08193
+free_delivery,21098,0.6084,18.2577,6.247,14.6791,17.5988,11.9206,6.9248,0.088042

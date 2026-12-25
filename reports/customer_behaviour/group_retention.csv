@@ -1,0 +1,17 @@
+experiment_group,weeks_since_first_order,eligible_customers,retained_customers,retention_pct,orders_per_eligible_customer
+control,0,4426,4426.0,100.0,1.1801
+free_delivery,0,4542,4542.0,100.0,1.2499
+control,1,4325,1319.0,30.4971,0.3612
+free_delivery,1,4468,1551.0,34.7135,0.4214
+control,2,4165,1281.0,30.7563,0.3649
+free_delivery,2,4339,1447.0,33.3487,0.41
+control,3,3932,1177.0,29.9339,0.3583
+free_delivery,3,4166,1405.0,33.7254,0.4045
+control,4,3570,1080.0,30.2521,0.3627
+free_delivery,4,3926,1279.0,32.5777,0.3923
+control,5,3096,958.0,30.9432,0.3637
+free_delivery,5,3530,1137.0,32.2096,0.3943
+control,6,2361,750.0,31.7662,0.3812
+free_delivery,6,2872,923.0,32.1379,0.3924
+control,7,1382,463.0,33.5022,0.4009
+free_delivery,7,1809,552.0,30.5141,0.3709
