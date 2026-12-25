@@ -14,6 +14,10 @@ data/processed/*
 !data/processed/.gitkeep
 *.zip
 
+# Unencrypted dashboard datasets
+dashboard/data/*.parquet
+dashboard/data/*.csv
+
 # Local analytical databases
 *.duckdb
 *.duckdb.wal
@@ -23,6 +27,7 @@ data/processed/*
 .env.*
 !.env.example
 .streamlit/secrets.toml
+*.key
 
 # Editor and operating system files
 .vscode/
