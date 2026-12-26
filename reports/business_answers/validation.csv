@@ -1,0 +1,24 @@
+Check,Status
+Q01 delivered,Passed
+Q02 ranked cities,Passed
+Q03 share,Passed
+Q04 AOV,Passed
+Q05 punctuality,Passed
+Q06 margin,Passed
+Q06 night costs,Passed
+Q07 lowest CM/order,Passed
+Q08 repeat,Passed
+Q09 refunded GMV rate,Passed
+Q10 duplicates,Passed
+Q11 UTC,Passed
+Q12 assignment,Passed
+Q12 frequency,Passed
+Q12 lift,Passed
+Gross less refunds equals ranked net GMV,Passed
+Night volume across cities and groups,Passed
+City CM adds to night CM,Passed
+Store-night coverage,Passed
+Q4 order counts,Passed
+Q5 order counts,Passed
+Q6 order counts,Passed
+Q9 order counts,Passed
